@@ -1,0 +1,2 @@
+# Tatuajes en la pierna 
+Porque no tener uno de los tatuajes más hermosos en la pierna con espectaculares figuras geométricas el cual te hará cada día amar realmente este tatuaje que te podrás hacer, ahora puedes encontrar la especialidad de los [Tatuajes en la pierna](http://tatuajesderosas.com/tatuajes-en-la-pierna/) y las últimas tendencias que están en el mundo de estos es por ello que te dejado un listado de fotos el cual podrás encontrar esta gran variedad.
